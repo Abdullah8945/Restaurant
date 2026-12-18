@@ -1,0 +1,638 @@
+
+/* =================================
+   ROYAL BITES - PREMIUM RESTAURANT
+================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    background: #101010;
+    color: #fff;
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+}
+
+:root {
+    --gold: #e9a23b;
+    --dark: #101010;
+    --card: #1b1b1b;
+    --light: #bdbdbd;
+}
+
+/* =================================
+   NAVBAR
+================================= */
+
+header {
+    width: 100%;
+    min-height: 85px;
+    padding: 18px 8%;
+    background: rgba(15, 15, 15, 0.97);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid #ffffff12;
+    box-shadow: 0 5px 20px #0005;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    white-space: nowrap;
+}
+
+.logo span {
+    color: var(--gold);
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+nav a {
+    color: #eee;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.3s;
+    position: relative;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background: var(--gold);
+    left: 0;
+    bottom: -7px;
+    transition: 0.3s;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+.nav-btn {
+    text-decoration: none;
+    color: #111;
+    background: var(--gold);
+    padding: 12px 22px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.nav-btn:hover {
+    background: #fff;
+    transform: translateY(-3px);
+}
+
+/* =================================
+   HERO SECTION
+================================= */
+
+
+.hero {
+    background:
+        linear-gradient(90deg, #000 5%, #000c 45%, #0005),
+        url("../14.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+.hero-content {
+    max-width: 650px;
+}
+
+.small-title {
+    color: var(--gold);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-bottom: 22px;
+}
+
+.hero h1 {
+    font-size: clamp(48px, 6vw, 76px);
+    line-height: 1.15;
+    font-weight: 800;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: var(--gold);
+}
+
+.hero-text {
+    color: #ddd;
+    font-size: 16px;
+    line-height: 1.9;
+    max-width: 520px;
+    margin-bottom: 35px;
+}
+
+/* BUTTONS */
+
+.main-btn {
+    display: inline-block;
+    background: var(--gold);
+    color: #111;
+    text-decoration: none;
+    padding: 15px 30px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.main-btn:hover {
+    background: #fff;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px #e9a23b40;
+}
+
+/* =================================
+   FEATURES
+================================= */
+
+.features {
+    background: #191919;
+    padding: 35px 8%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    border-bottom: 1px solid #ffffff10;
+}
+
+.feature {
+    text-align: center;
+    padding: 15px;
+    transition: 0.3s;
+}
+
+.feature:hover {
+    transform: translateY(-5px);
+}
+
+.feature h3 {
+    color: var(--gold);
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.feature p {
+    color: var(--light);
+    font-size: 13px;
+}
+
+/* =================================
+   MENU SECTION
+================================= */
+
+.menu-section {
+    padding: 100px 8%;
+    background: var(--dark);
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.section-heading h2 {
+    font-size: clamp(28px, 4vw, 42px);
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.section-heading h2 span {
+    color: var(--gold);
+}
+
+.section-heading > p:last-child {
+    color: var(--light);
+    font-size: 14px;
+}
+
+/* FOOD GRID */
+
+.food-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+}
+
+/* FOOD CARD */
+
+.food-card {
+    background: var(--card);
+    border: 1px solid #ffffff12;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.35s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.food-card:hover {
+    transform: translateY(-9px);
+    border-color: var(--gold);
+    box-shadow: 0 15px 35px #0008;
+}
+
+/* FOOD IMAGE */
+
+.food-card img {
+    width: 100%;
+    height: 235px;
+    object-fit: cover;
+    display: block;
+    transition: 0.5s;
+}
+
+.food-card:hover img {
+    transform: scale(1.06);
+}
+
+/* FOOD DETAILS */
+
+.food-info {
+    padding: 23px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.category {
+    color: var(--gold);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.food-info h3 {
+    color: #fff;
+    font-size: 19px;
+    margin: 12px 0;
+    font-weight: 600;
+}
+
+.food-info p {
+    color: #aaa;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+/* PRICE AND ORDER BUTTON */
+
+.card-bottom {
+    margin-top: auto;
+    padding-top: 15px;
+    border-top: 1px solid #ffffff15;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.card-bottom h4 {
+    color: var(--gold);
+    font-size: 19px;
+    white-space: nowrap;
+}
+
+.order-btn {
+    background: var(--gold);
+    color: #111;
+    text-decoration: none;
+    padding: 11px 15px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 700;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.order-btn:hover {
+    background: #fff;
+    transform: translateY(-3px);
+}
+
+/* =================================
+   ABOUT SECTION
+================================= */
+
+
+.about {
+    background:
+        linear-gradient(#000c, #000c),
+        url("../15.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.about-content {
+    max-width: 750px;
+    margin: auto;
+}
+
+.about h2 {
+    font-size: clamp(30px, 4vw, 43px);
+    margin-bottom: 20px;
+}
+
+.about h2 span {
+    color: var(--gold);
+}
+
+.about-content > p:not(.small-title) {
+    color: #ddd;
+    font-size: 15px;
+    line-height: 2;
+    margin-bottom: 30px;
+}
+
+/* =================================
+   CONTACT SECTION
+================================= */
+
+.contact {
+    padding: 90px 8%;
+    text-align: center;
+    background: #171717;
+}
+
+.contact h2 {
+    font-size: clamp(28px, 4vw, 40px);
+    margin-bottom: 25px;
+}
+
+.contact h2 span {
+    color: var(--gold);
+}
+
+.contact p:not(.small-title) {
+    color: #ccc;
+    font-size: 15px;
+    margin: 16px 0;
+}
+
+.contact .main-btn {
+    margin-top: 20px;
+}
+
+/* =================================
+   FOOTER
+================================= */
+
+footer {
+    background: #080808;
+    padding: 40px 8%;
+    text-align: center;
+    border-top: 1px solid #ffffff12;
+}
+
+footer .logo {
+    margin-bottom: 12px;
+}
+
+footer p {
+    color: #999;
+    font-size: 13px;
+    margin: 8px 0;
+}
+
+/* =================================
+   TABLET RESPONSIVE
+================================= */
+
+@media (max-width: 1000px) {
+
+    header {
+        padding: 18px 5%;
+    }
+
+    nav {
+        gap: 17px;
+    }
+
+    .food-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .hero {
+        padding: 70px 6%;
+    }
+
+    .menu-section {
+        padding: 75px 5%;
+    }
+}
+
+/* =================================
+   MOBILE RESPONSIVE
+================================= */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        padding: 20px 5%;
+        gap: 18px;
+    }
+
+    .logo {
+        font-size: 25px;
+    }
+
+    nav {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    .nav-btn {
+        padding: 11px 22px;
+    }
+
+    .hero {
+        min-height: 500px;
+        padding: 65px 6%;
+        background-position: center;
+    }
+
+    .hero h1 {
+        font-size: 49px;
+    }
+
+    .hero-text {
+        font-size: 14px;
+    }
+
+    .features {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        padding: 30px 6%;
+    }
+
+    .feature {
+        padding: 12px;
+    }
+
+    .menu-section {
+        padding: 65px 5%;
+    }
+
+    .section-heading {
+        margin-bottom: 35px;
+    }
+
+    .food-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 17px;
+    }
+
+    .food-card img {
+        height: 175px;
+    }
+
+    .food-info {
+        padding: 15px;
+    }
+
+    .food-info h3 {
+        font-size: 16px;
+    }
+
+    .card-bottom {
+        flex-wrap: wrap;
+    }
+
+    .order-btn {
+        flex: 1;
+    }
+
+    .about {
+        padding: 75px 6%;
+    }
+
+    .contact {
+        padding: 70px 6%;
+    }
+}
+
+/* =================================
+   SMALL MOBILE
+================================= */
+
+@media (max-width: 480px) {
+
+    header {
+        gap: 15px;
+    }
+
+    nav {
+        gap: 13px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: 440px;
+        padding: 50px 6%;
+    }
+
+    .hero h1 {
+        font-size: 39px;
+    }
+
+    .hero-text {
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+    .small-title {
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+
+    .main-btn {
+        padding: 13px 21px;
+        font-size: 13px;
+    }
+
+    .food-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .food-card img {
+        height: 235px;
+    }
+
+    .food-info {
+        padding: 22px;
+    }
+
+    .food-info h3 {
+        font-size: 19px;
+    }
+
+    .card-bottom {
+        flex-wrap: nowrap;
+    }
+
+    .order-btn {
+        flex: initial;
+    }
+
+    .section-heading h2 {
+        font-size: 28px;
+    }
+
+    .about h2,
+    .contact h2 {
+        font-size: 29px;
+    }
+
+    footer {
+        padding: 30px 5%;
+    }
+}
